@@ -1,0 +1,22 @@
+{
+  "name": "moltsets",
+  "displayName": "MoltSets",
+  "version": "1.0.0",
+  "description": "B2B contact data for go-to-market work: find people and companies, and get verified work emails.",
+  "author": {
+    "name": "MoltSets",
+    "email": "support@moltsets.com",
+    "url": "https://moltsets.com"
+  },
+  "homepage": "https://moltsets.com",
+  "privacyPolicyUrl": "https://moltsets.com/privacy-policy/",
+  "license": "MIT",
+  "keywords": [
+    "b2b",
+    "sales",
+    "prospecting",
+    "enrichment",
+    "work-email",
+    "company-data"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "moltsets": {
+      "type": "http",
+      "url": "https://mcp.moltsets.com/mcp/claude"
+    }
+  }
+}
